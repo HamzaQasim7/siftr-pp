@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siftr Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --card: #111826;
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+      --accent: #1a8f6a;
+      --border: #1f2937;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 40px auto;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+    }
+    h1, h2 { line-height: 1.3; margin-top: 0; }
+    h1 { font-size: 28px; margin-bottom: 8px; }
+    h2 {
+      margin-top: 28px;
+      font-size: 18px;
+      color: #d1fae5;
+    }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); margin-bottom: 20px; }
+    a { color: #6ee7b7; }
+    code {
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 6px;
+      padding: 1px 6px;
+      color: #d1fae5;
+    }
+    .note {
+      border-left: 3px solid var(--accent);
+      padding: 10px 12px;
+      background: rgba(26, 143, 106, 0.08);
+      border-radius: 8px;
+      color: #d1fae5;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Privacy Policy for Siftr</h1>
+      <p class="meta"><strong>Effective date:</strong> May 7, 2026</p>
+
+      <p>
+        Siftr ("we", "our", or "the extension") is a Chrome extension that helps users find, jump to, and annotate prompts in supported AI chat interfaces.
+        This Privacy Policy explains what data Siftr processes and how that data is handled.
+      </p>
+
+      <h2>1. Information We Process</h2>
+      <p>Siftr processes the following information to provide its core features:</p>
+      <ul>
+        <li>Text of your chat prompts/messages visible on supported pages (for indexing and navigation).</li>
+        <li>Notes you create in the extension.</li>
+        <li>Metadata needed for organization, such as timestamps and local chat identifiers.</li>
+      </ul>
+
+      <h2>2. How Data Is Stored</h2>
+      <ul>
+        <li>Data is stored locally in your browser using Chrome extension storage (<code>chrome.storage.local</code>).</li>
+        <li>Data remains on your device unless you manually export it.</li>
+        <li>When you use the export feature, a markdown file is generated and downloaded locally on your device.</li>
+      </ul>
+
+      <h2>3. Data Sharing and Sale</h2>
+      <p class="note">
+        Siftr does not sell, rent, or share your personal data with third parties for advertising or marketing.
+      </p>
+      <ul>
+        <li>No analytics SDKs are included.</li>
+        <li>No advertising trackers are included.</li>
+        <li>No remote server is used to store your notes or prompt index.</li>
+      </ul>
+
+      <h2>4. Permissions and Why They Are Needed</h2>
+      <ul>
+        <li><code>storage</code>: To save your notes and prompt index locally in your browser.</li>
+        <li><code>activeTab</code> and <code>scripting</code>: To run the extension interface on supported AI chat pages.</li>
+        <li><code>host_permissions</code> for supported domains: To detect and index chat prompts only on those sites.</li>
+      </ul>
+
+      <h2>5. Data Retention and Control</h2>
+      <ul>
+        <li>You control your data directly in your browser.</li>
+        <li>You can remove extension data by clearing extension storage or uninstalling the extension.</li>
+        <li>You can export your data at any time using the extension’s export feature.</li>
+      </ul>
+
+      <h2>6. Security</h2>
+      <p>
+        We use Chrome's extension sandbox and local storage model to limit data exposure.
+        However, no software environment can be guaranteed 100% secure.
+      </p>
+
+      <h2>7. Children's Privacy</h2>
+      <p>
+        Siftr is not directed to children under 13, and we do not knowingly collect personal information from children.
+      </p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any updates will be posted at the same URL where this policy is hosted.
+      </p>
+
+      <h2>9. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy, contact: <strong>progfinity.co@gmail.com</strong>
+      </p>
+    </div>
+  </div>
+</body>
+</html>
